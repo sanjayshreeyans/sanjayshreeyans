@@ -4,14 +4,6 @@ I’m a computer science student and Bodenhamer Fellow at the University of Arka
 
 [LinkedIn](https://www.linkedin.com/in/sanjay-shreeyans-javangula/) · [Try Duely](https://sanjayshreeyans.github.io/duely/#try) · [Explore Pluma](https://sanjayshreeyans.github.io/pluma/)
 
-## Getting Pico to listen in a noisy classroom
-
-Soham Shekhar and I built **ExpressBuddy** to help kids who stutter or have trouble communicating. Kids practice conversations with Pico, an AI panda, and learn to recognize emotions.
-
-We piloted it with speech-language pathologists at two schools in Bentonville. On school Chromebooks, Pico struggled to hear kids over classroom noise, so I rebuilt the audio pipeline. That’s the part of building software I enjoy most — seeing where it breaks for the people using it, then going back to fix it.
-
-ExpressBuddy earned a [First Award in Software Design](https://www.societyforscience.org/press-release/regeneron-isef-2026-full-awards/#:~:text=SFTD022T) and a [special award from AAAI](https://www.societyforscience.org/press-release/regeneron-isef-2026-special-awards-ceremony/#:~:text=SFTD022T) at Regeneron ISEF 2026.
-
 ## Projects you can try
 
 | Project | What I wanted to know | Explore |
